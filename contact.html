@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Kalvi Aviation College, Chennai</title>
+<meta name="description" content="Contact Kalvi Aviation College, Chennai — admissions office, address, and enquiry form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" style="stroke:var(--phosphor)" fill="none" stroke-width="1.5"/>
+        <path d="M8 22 L30 16 L8 10 L13 16 Z" style="stroke:var(--brass)" stroke-width="1.6" fill="none"/>
+      </svg>
+      <span class="brand__text">Kalvi Aviation College<small>Chennai, Tamil Nadu</small></span>
+    </a>
+    <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span></button>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="faculty.html">Faculty</a></li>
+      <li><a href="courses.html">Programmes</a></li>
+      <li><a href="facilities.html">Facilities</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="section" style="padding-bottom:2rem;">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1>Send us a signal.</h1>
+      <p class="hero__lede">For B.Sc. Aviation admissions, use the form below or call the admissions office directly. For anything about ground school, simulator slots, or visiting the campus, the same form reaches the front office.</p>
+    </div>
+  </section>
+
+  <section class="section section--panel" style="padding-top:0;">
+    <div class="wrap grid grid--2" style="align-items:start;">
+
+      <form class="form-panel" action="#" method="post">
+        <fieldset>
+          <legend>Admissions enquiry form</legend>
+
+          <div class="field-row field-row--split">
+            <div>
+              <label for="fname">First name</label>
+              <input type="text" id="fname" name="fname" required>
+            </div>
+            <div>
+              <label for="lname">Last name</label>
+              <input type="text" id="lname" name="lname" required>
+            </div>
+          </div>
+
+          <div class="field-row field-row--split">
+            <div>
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91" required>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label for="reason">Reason for enquiry</label>
+            <select id="reason" name="reason" required>
+              <option value="">Choose one</option>
+              <option value="bsc">B.Sc. Aviation admissions</option>
+              <option value="ground">DGCA ground school coaching</option>
+              <option value="cabin">Cabin crew &amp; airport operations diploma</option>
+              <option value="visit">Visiting the campus</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <div class="field-row consent">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">I agree that the college may contact me by email or phone about this enquiry.</label>
+          </div>
+
+          <button type="submit" class="btn btn--brass">Send message</button>
+        </fieldset>
+      </form>
+
+      <aside>
+        <h2 style="margin-top:0;">Visiting</h2>
+        <ul class="info-list">
+          <li><span class="k">Address</span><span>Kalvi Aviation College, near Meenambakkam Flying Club, GST Road, Chennai – 600 123, Tamil Nadu</span></li>
+          <li><span class="k">Office</span><span>Admissions Cell, Ground Floor, Main Block</span></li>
+          <li><span class="k">Hours</span><span>Mon–Sat, 9:00 AM–5:30 PM during term</span></li>
+          <li><span class="k">Phone</span><span><a href="tel:+914423456789">+91 44 2345 6789</a></span></li>
+          <li><span class="k">Email</span><span><a href="mailto:admissions@kalviaviation.edu.in">admissions@kalviaviation.edu.in</a></span></li>
+        </ul>
+
+        <h2 style="margin-top:2.2rem;">Prospective cadets</h2>
+        <p style="color:var(--muted)">DGCA medical certification (Class 1 or 2) is arranged separately through an empanelled examiner and is not handled by the college. The admissions cell can guide you to the nearest approved centre.</p>
+        <a class="btn btn--ghost" href="courses.html">Back to programmes</a>
+      </aside>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>Kalvi Aviation College</h4>
+      <p style="color:var(--muted);max-width:32ch;">Near Meenambakkam Flying Club, GST Road, Chennai – 600 123, Tamil Nadu, India.</p>
+    </div>
+    <div>
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="courses.html">Programmes</a></li>
+        <li><a href="facilities.html">Facilities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:admissions@kalviaviation.edu.in">admissions@kalviaviation.edu.in</a></li>
+        <li><a href="tel:+914423456789">+91 44 2345 6789</a></li>
+        <li><a href="contact.html">Visitor directions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Kalvi Aviation College, Chennai, Tamil Nadu.</span>
+   
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
